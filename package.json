@@ -1,0 +1,5 @@
+{
+  "name": "game-slop-content-host",
+  "private": true,
+  "scripts": {"build": "node build.mjs", "dev": "node build.mjs && node dev.mjs"}
+}
